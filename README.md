@@ -2,9 +2,9 @@
 
 <img src=".github/readme/banner.png" alt="Sillage" width="100%">
 
-### Sillage — See what your homebrews left behind
+### Sillage — Tidy your Switch SD card
 
-**Nintendo&nbsp;Switch · SD&nbsp;card · cleanup · homebrew**
+**Nintendo&nbsp;Switch · SD&nbsp;card · cleanup · quarantine**
 
 [![status: coming soon](https://img.shields.io/badge/status-coming%20soon-orange)](README.md)
 [![license: GPLv3](https://img.shields.io/badge/license-GPLv3-blue.svg)](LICENSE)
@@ -13,10 +13,14 @@
 
 ---
 
-Sillage is a Nintendo Switch homebrew that looks at your SD card, finds what
-homebrews left behind (old folders, caches, orphaned files), shows you exactly
-what it would remove and how much space that frees, and moves it to a
-quarantine you can restore from.
+Sillage is a Nintendo Switch homebrew that cleans your SD card. It scans the
+card, shows you exactly what it would remove and how much space that frees,
+and moves it to a quarantine you can restore from. Nothing is deleted before
+you have seen it.
+
+The first release looks at what homebrews and custom firmware leave behind
+(old folders, caches, orphaned files). More areas of the card come later, each
+with its own rules, always previewed and quarantined first.
 
 > [!WARNING]
 > **Coming soon.** Nothing is released yet, there is nothing to install.
