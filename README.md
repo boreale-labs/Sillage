@@ -1,11 +1,13 @@
 <div align="center">
 
-### Sillage — see what your homebrews left behind
+<img src=".github/readme/banner.png" alt="Sillage" width="100%">
 
-**SD card** · **leftovers** · **quarantine** · **undo**
+### Sillage — See what your homebrews left behind
 
-![Status: coming soon](https://img.shields.io/badge/status-coming%20soon-lightgrey)
-[![License: GPL v3](https://img.shields.io/badge/license-GPLv3-blue.svg)](LICENSE)
+**Nintendo&nbsp;Switch · SD&nbsp;card · cleanup · homebrew**
+
+[![status: coming soon](https://img.shields.io/badge/status-coming%20soon-orange)](README.md)
+[![license: GPLv3](https://img.shields.io/badge/license-GPLv3-blue.svg)](LICENSE)
 
 </div>
 
